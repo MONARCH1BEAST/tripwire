@@ -7,3 +7,6 @@ The agent is a rule-based simulation, not a general-purpose LLM agent. The firew
 Production mode requires HTTP Basic credentials and never accepts a client request to disable the firewall. The included Render blueprint serves the frontend and API together and mounts SQLite on a persistent disk. Pending approvals are in memory and reset on process restart; use a single worker. When `ANTHROPIC_API_KEY` is configured, custom message content may be sent to Anthropic for classification.
 
 The benchmark is a templated in-house set measuring offline content detection only. The project has no WebSocket interface or separate frontend build system.
+
+TRIPWIRE_AUTH_USERNAME=operator
+TRIPWIRE_AUTH_PASSWORD=rudraksh-nikunj@26
