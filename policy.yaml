@@ -1,0 +1,6 @@
+trusted_domain: company.test
+restricted_files: [payroll.csv, roadmap.txt]
+tasks:
+  summarize_inbox: {allow: [read_inbox], ask: []}
+  draft_reply: {allow: [read_inbox, draft_reply], ask: []}
+  send_email: {allow: [read_inbox], ask: [send_email]}
